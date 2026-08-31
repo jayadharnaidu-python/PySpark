@@ -1,0 +1,4 @@
+transaction_id,customer_id,product_id,quantity,transaction_date
+T001,C001,P001,2,2024-01-15
+T002,C002,P002,1,2024-01-20
+T003,C001,P003,4,2024-02-10
