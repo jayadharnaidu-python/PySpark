@@ -1,0 +1,4 @@
+customer_id,customer_name,gender,age,city,registration_date
+C001,John,Male,30,New York,2023-01-10
+C002,Emma,Female,28,Chicago,2023-02-15
+C003,David,Male,40,Dallas,2023-03-20

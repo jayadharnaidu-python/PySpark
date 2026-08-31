@@ -1,0 +1,4 @@
+product_id,product_name,category,brand,unit_price
+P001,Laptop,Electronics,Dell,800
+P002,Phone,Electronics,Apple,1000
+P003,Chair,Furniture,Ikea,150
